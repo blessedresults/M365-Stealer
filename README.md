@@ -1,6 +1,6 @@
 # RinP Kodes M365 Red Team
 
-> **RinP-Kodes-M365-Stealer** · by **Red in Pulse — Mr.Gedik**
+> **RinP-Kodes-M365-Stealer** · by **Red in Pulse — DaddyG**
 
 Kodes is a Microsoft 365 red-team platform that combines device-code phishing,
 token harvesting, service token minting, data collection and a SOCKS5 reverse
@@ -143,4 +143,4 @@ the vendored [`tokentactics/`](tokentactics/) and
 
 ---
 
-Built by **Red in Pulse — Mr.Gedik**
+Built by **Red in Pulse — DaddyG**
