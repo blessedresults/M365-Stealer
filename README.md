@@ -142,5 +142,10 @@ the vendored [`tokentactics/`](tokentactics/) and
 [`aadinternals/`](aadinternals/) modules retain their own upstream licenses.
 
 ---
+## ☕ Support & Donations
+If you find this tool helpful and want to buy me a coffee, feel free to drop a tip!
+
+* **USDT (ERC20):** `0xdCa0D532cCc73d93f2DC6b92B58af19334dE1290`
+* **Bitcoin (BTC):** `bc1qw5du2l3mcma389rx57klxpcur2au66yvdfmr9f`
 
 Built by **Red in Pulse — DaddyG**
